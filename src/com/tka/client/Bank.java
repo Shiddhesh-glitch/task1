@@ -10,6 +10,7 @@ public class Bank {
 		}else {
 			System.out.println("IN balan");
 		}
+		System.out.println();
 	}
 
 }
